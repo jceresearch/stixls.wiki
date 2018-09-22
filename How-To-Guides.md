@@ -1,5 +1,3 @@
-# HOW-TO GUIDES
-
 A how-to guide:
 
 is goal-oriented
